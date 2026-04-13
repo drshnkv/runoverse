@@ -77,7 +77,7 @@ Explore 439,746 lemmas from 292,092 Finnish and Estonian runosong poems — with
 
 ```
 Veskis, K. (2026). RunoVerse: A Digital Explorer for Finnic Runosong Corpora
-(Version 1.0) [Web application]. Estonian Literary Museum.
+(Version 1.0) [Web application]. Estonian Folklore Archives of the Estonian Literary Museum.
 https://runoverse.org/
 ```
 
@@ -87,7 +87,7 @@ https://runoverse.org/
   author = {Veskis, Kaarel},
   title = {{RunoVerse}: A Digital Explorer for Finnic Runosong Corpora},
   year = {2026},
-  publisher = {Estonian Literary Museum},
+  publisher = {Estonian Folklore Archives of the Estonian Literary Museum},
   url = {https://runoverse.org/},
   note = {Version 1.0}
 }
@@ -96,13 +96,13 @@ https://runoverse.org/
 ## Data Sources
 
 - [SKVR](https://skvr.fi/) — Finnish Literature Society
-- [ERAB](https://www.folklore.ee/regilaul/) — Estonian Folklore Archives, Estonian Literary Museum
+- [ERAB](https://www.folklore.ee/regilaul/) — Estonian Folklore Archives, Estonian Folklore Archives of the Estonian Literary Museum
 - Dictionary data from EKSS, EMS, Idamurre, Seto, and Moistatuste dictionaries
 
 ## Author
 
 **Kaarel Veskis**
-Estonian Literary Museum / University of Tartu
+Estonian Folklore Archives of the Estonian Literary Museum / University of Tartu
 
 ## License
 
